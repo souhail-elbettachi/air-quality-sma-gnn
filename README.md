@@ -1,6 +1,6 @@
 # Prédiction collaborative de la qualité de l'air
 
-> **Ma version** du projet réalisé en équipe avec Ali Nouar, Youssef Benayed et Mohamed Bakkouri.
+> **Ma version** du projet réalisé en équipe avec Ali Nouar, Youssef Benayad et Mohamed Bakkouri.
 > Dépôt d'origine : [Ali9104/air-quality-sma-gnn](https://github.com/Ali9104/air-quality-sma-gnn). L'historique Git conserve les commits de chacun.
 >
 > **Ma partie :** prétraitement des données et construction du graphe des stations (`preprocessing/`).
@@ -28,7 +28,7 @@ ensemble.
 | --- | --- |
 | Ali Nouar | Systèmes multi-agents, JADE, intégration |
 | Souhail El Bettachi | Prétraitement des données, construction du graphe |
-| Youssef Benayed | GNN, évaluation, API REST |
+| Youssef Benayad | GNN, évaluation, API REST |
 | Mohamed Bakkouri | Tableau de bord, visualisation |
 
 ## Résultats principaux
