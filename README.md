@@ -1,5 +1,11 @@
 # Prédiction collaborative de la qualité de l'air
 
+> **Ma version** du projet réalisé en équipe avec Ali Nouar, Youssef Benayed et Mohamed Bakkouri.
+> Dépôt d'origine : [Ali9104/air-quality-sma-gnn](https://github.com/Ali9104/air-quality-sma-gnn). L'historique Git conserve les commits de chacun.
+>
+> **Ma partie :** prétraitement des données et construction du graphe des stations (`preprocessing/`).
+
+
 Douze stations de mesure de Pékin, représentées par des **agents JADE**, prévoient la classe de
 qualité de l'air (PM2.5, norme chinoise HJ 633-2012) **6 heures à l'avance**. Les agents contrôlent leur
 capteur, partagent leurs mesures, demandent de l'aide à leurs voisines quand ils sont incertains
@@ -45,7 +51,7 @@ Détails, intervalles de confiance et tests de significativité : voir le rappor
 Pré-requis : Git, **Python 3.11 à 3.13**, **Java 17** et **Maven** (pour les agents).
 
 ```bash
-git clone https://github.com/Ali9104/air-quality-sma-gnn.git
+git clone https://github.com/souhail-elbettachi/air-quality-sma-gnn.git
 cd air-quality-sma-gnn
 python -m venv .venv
 .venv\Scripts\activate            # Windows ; sous Linux / macOS : source .venv/bin/activate
