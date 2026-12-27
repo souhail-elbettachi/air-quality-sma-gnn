@@ -5,7 +5,6 @@
 >
 > **Ma partie :** prétraitement des données et construction du graphe des stations (`preprocessing/`).
 
-
 Douze stations de mesure de Pékin, représentées par des **agents JADE**, prévoient la classe de
 qualité de l'air (PM2.5, norme chinoise HJ 633-2012) **6 heures à l'avance**. Les agents contrôlent leur
 capteur, partagent leurs mesures, demandent de l'aide à leurs voisines quand ils sont incertains
@@ -17,6 +16,8 @@ ensemble.
   [docs/rapport.md](docs/rapport.md)
 - Plan de la présentation : [docs/presentation.md](docs/presentation.md)
 - Tous les résultats, figures comprises : [resultats/02_resultats.ipynb](resultats/02_resultats.ipynb)
+
+![Tableau de bord du rejeu multi-agent](docs/figures/tableau_de_bord.png)
 
 ## Contexte
 
