@@ -29,3 +29,11 @@ dashboard/runtime/
 
 # Journaux des agents (volumineux, régénérés à chaque rejeu)
 runtime/
+
+# Secrets et bases locales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.sqlite3
